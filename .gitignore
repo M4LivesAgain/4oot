@@ -1,0 +1,5 @@
+.cargo-target/
+target/
+*.log
+prebuilt/*
+!prebuilt/push_and_run.sh
