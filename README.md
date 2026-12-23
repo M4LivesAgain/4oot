@@ -44,6 +44,7 @@ Both scripts write their binary to `prebuilt/` (`prebuilt/4oot` and `prebuilt/4o
 ```
 4oot/
 ├── README.md
+├── LICENSE
 ├── .gitignore
 ├── build/
 │   ├── build-engine.sh        builds prebuilt/4oot from src/engine
@@ -356,7 +357,7 @@ After the module loads, the kernel's `su` compatibility path handles `/system/bi
 
 ## License
 
-No license file is included yet. Add the license you want before publishing the repository.
+The project code is released under the MIT License. See [LICENSE](LICENSE). You can use, change, share, or sell it, as long as the copyright notice stays in the copies. The third-party binaries in `prebuilt/` keep their own licenses.
 
 ---
 
